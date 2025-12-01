@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>Gestor Caótico de Tareas y Notas</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>Gestor Caótico de Tareas y Notas</h1>
+    <p class="subtitle">Aplicación a propósito llena de malas prácticas, pero funcional 😅</p>
+  </header>
+
+  <main class="layout">
+    <section class="panel">
+      <h2>Tareas</h2>
+      <form id="taskForm" class="form-block">
+        <label>
+          Título de la tarea
+          <input type="text" id="taskTitle" />
+        </label>
+        <label>
+          Descripción
+          <textarea id="taskDescription"></textarea>
+        </label>
+        <label>
+          Prioridad
+          <select id="taskPriority">
+            <option value="alta">Alta</option>
+            <option value="media">Media</option>
+            <option value="baja">Baja</option>
+          </select>
+        </label>
+        <button type="submit">Guardar Tarea</button>
+      </form>
+      <div class="list-header">
+        <h3>Listado de tareas</h3>
+        <button id="clearTasksBtn" class="danger">Borrar todas</button>
+      </div>
+      <ul id="taskList" class="item-list"></ul>
+    </section>
+
+    <section class="panel">
+      <h2>Notas rápidas</h2>
+      <form id="noteForm" class="form-block">
+        <label>
+          Título de la nota
+          <input type="text" id="noteTitle" />
+        </label>
+        <label>
+          Contenido
+          <textarea id="noteContent"></textarea>
+        </label>
+        <button type="submit">Guardar Nota</button>
+      </form>
+      <div class="list-header">
+        <h3>Listado de notas</h3>
+        <button id="clearNotesBtn" class="danger">Borrar todas</button>
+      </div>
+      <ul id="noteList" class="item-list"></ul>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>Hecho para romper todas las reglas de clean code, pero con cariño ❤️</p>
+  </footer>
+
+  <!-- Muchos scripts separados a propósito -->
+  <script src="js/storage.js"></script>
+  <script src="js/ui-helpers.js"></script>
+  <script src="js/tasks.js"></script>
+  <script src="js/notes.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
